@@ -15,7 +15,8 @@ Il problema è stato modellato come un Vehicle Routing Problem (VRP) utilizzando
 - VRP con Time Windows (VRPTW)
 - Green VRP (ottimizzazione emissioni CO₂)
 
-I modelli sono stati implementati e risolti tramite IBM ILOG CPLEX.
+I modelli sono stati implementati e risolti tramite IBM ILOG CPLEX. 
+I codici relativi a ciascuno dei 4 modelli sviluppati sono visualizzabili nel file 'code.pdf'. 
 
 ## Tecnologie 
 - IBM ILOG CPLEX  
@@ -29,4 +30,4 @@ L'analisi ha permesso di confrontare diverse strategie di raccolta, evidenziando
 - riduzione delle emissioni  
 
 ## Documento completo
-Il documento completo della tesi è disponibile nel file `thesis.pdf`.
+Il documento completo della tesi è disponibile nel file 'thesis.pdf'.
