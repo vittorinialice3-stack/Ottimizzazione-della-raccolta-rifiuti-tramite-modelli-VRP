@@ -1,33 +1,44 @@
-# Ottimizzazione-della-raccolta-rifiuti-tramite-modelli-VRP
-Ottimizzazione della raccolta rifiuti urbani tramite modelli di Vehicle Routing Problem (VRP) e CPLEX, con focus su riduzione dei costi e miglioramento dell’efficienza logistica.
+# Waste Collection Optimization through Vehicle Routing Problem (VRP) Models
 
-## Obiettivo
-L'obiettivo del progetto è ottimizzare i percorsi dei veicoli per la raccolta dei rifiuti urbani nella città di Roma, al fine di ridurre la distanza percorsa, i costi operativi e l’impatto ambientale.
+Optimization of urban waste collection through Vehicle Routing Problem (VRP) models and CPLEX, focusing on cost reduction and improved logistical efficiency.
 
-## Contesto
-Il progetto si basa sul sistema di raccolta rifiuti gestito da AMA S.p.A., evidenziando criticità legate all’efficienza del servizio e alla percezione negativa da parte dei cittadini.
+## Objective
 
-## Metodologia
-Il problema è stato modellato come un Vehicle Routing Problem (VRP) utilizzando diverse varianti:
+The objective of this project is to optimize vehicle routes for urban waste collection in the city of Rome, aiming to reduce traveled distances, operational costs, and environmental impact.
 
-- Capacitated VRP (CVRP)
-- Multi-Depot VRP (MDVRP)
-- VRP con Time Windows (VRPTW)
-- Green VRP (ottimizzazione emissioni CO₂)
+## Context
 
-I modelli sono stati implementati e risolti tramite IBM ILOG CPLEX. 
-I codici relativi a ciascuno dei 4 modelli sviluppati sono visualizzabili nel file 'code.pdf'. 
+The project is based on the waste collection system managed by AMA S.p.A., highlighting critical issues related to service efficiency and the negative perception of waste management by citizens.
 
-## Tecnologie 
-- IBM ILOG CPLEX  
-- Ottimizzazione matematica  
+## Methodology
 
-## Risultati
-L'analisi ha permesso di confrontare diverse strategie di raccolta, evidenziando possibili miglioramenti in termini di:
+The problem was formulated as a Vehicle Routing Problem (VRP) and analyzed through different variants:
 
-- efficienza dei percorsi  
-- utilizzo dei veicoli  
-- riduzione delle emissioni  
+- **Capacitated VRP (CVRP)**
+- **Multi-Depot VRP (MDVRP)**
+- **VRP with Time Windows (VRPTW)**
+- **Green VRP (CO₂ emission optimization)**
 
-## Documento completo
-Il documento completo della tesi è disponibile nel file 'thesis.pdf'.
+The models were implemented and solved using **IBM ILOG CPLEX**.  
+The codes related to each of the four developed models are available in the file `code.pdf`.
+
+## Technologies
+
+- IBM ILOG CPLEX
+- Mathematical Optimization
+
+## Results
+
+The analysis allowed a comparison of different waste collection strategies, highlighting potential improvements in terms of:
+
+- route efficiency
+- vehicle utilization
+- emission reduction
+
+## Complete Document
+
+The complete thesis document is available in the file `thesis.pdf`.
+
+---
+
+**Note:** The complete thesis document is written in Italian.
